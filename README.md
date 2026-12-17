@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://github.com/dawitalemu4/postwoman/assets/106638403/7555cd2c-3cf0-42fa-9420-90c35502a897" alt="keycurl icon" style="width: 50px; height: 50px;">
+    <img src="https://github.com/4dawit/postwoman/assets/106638403/7555cd2c-3cf0-42fa-9420-90c35502a897" alt="keycurl icon" style="width: 50px; height: 50px;">
     <p>keycurl</p>
 </h1>
 
@@ -22,10 +22,10 @@ keycurl is a self-hosted dev tool that achieves what postman does but with my pe
 ### Make Request
 
 <video height="600px" controls autoplay preload muted loop>
-    <source src="https://github.com/dawitalemu4/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f">
+    <source src="https://github.com/4dawit/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f">
 </video>
 
-<p style="visibility:hidden">https://github.com/dawitalemu4/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f</p>
+<p style="visibility:hidden">https://github.com/4dawit/postwoman/assets/106638403/b09125dd-565e-479f-be58-194261c2667f</p>
 
 > JSON and HTML responses are automatically formatted.
 
@@ -33,28 +33,28 @@ keycurl is a self-hosted dev tool that achieves what postman does but with my pe
 ### History List
 
 <video height="600px" controls autoplay preload muted loop>
-    <source src="https://github.com/dawitalemu4/postwoman/assets/106638403/27d2a4b0-9890-43bd-9bfd-8f928445e011">
+    <source src="https://github.com/4dawit/postwoman/assets/106638403/27d2a4b0-9890-43bd-9bfd-8f928445e011">
 </video>
 
-<p style="visibility:hidden">https://github.com/dawitalemu4/postwoman/assets/106638403/27d2a4b0-9890-43bd-9bfd-8f928445e011</p>
+<p style="visibility:hidden">https://github.com/4dawit/postwoman/assets/106638403/27d2a4b0-9890-43bd-9bfd-8f928445e011</p>
 
 
 ### Favorites List
 
 <video height="600px" controls autoplay preload muted loop>
-    <source src="https://github.com/dawitalemu4/postwoman/assets/106638403/9dd3a5b9-e647-48ec-932f-6b0bd84885bd">
+    <source src="https://github.com/4dawit/postwoman/assets/106638403/9dd3a5b9-e647-48ec-932f-6b0bd84885bd">
 </video>
 
-<p style="visibility:hidden">https://github.com/dawitalemu4/postwoman/assets/106638403/9dd3a5b9-e647-48ec-932f-6b0bd84885bd</p>
+<p style="visibility:hidden">https://github.com/4dawit/postwoman/assets/106638403/9dd3a5b9-e647-48ec-932f-6b0bd84885bd</p>
 
 
 ### Fill Form from List
 
 <video height="600px" controls autoplay preload muted loop>
-    <source src="https://github.com/dawitalemu4/postwoman/assets/106638403/2b725e99-f3b3-4b6c-ba3c-33f6369b3e1d">
+    <source src="https://github.com/4dawit/postwoman/assets/106638403/2b725e99-f3b3-4b6c-ba3c-33f6369b3e1d">
 </video>
 
-<p style="visibility:hidden">https://github.com/dawitalemu4/postwoman/assets/106638403/2b725e99-f3b3-4b6c-ba3c-33f6369b3e1d</p>
+<p style="visibility:hidden">https://github.com/4dawit/postwoman/assets/106638403/2b725e99-f3b3-4b6c-ba3c-33f6369b3e1d</p>
 
 
 Go to [keycurl.github.io/features](https://keycurl.github.io/features) to view all features.
@@ -64,7 +64,7 @@ Go to [keycurl.github.io/features](https://keycurl.github.io/features) to view a
 
 ### Docker Setup
 
-See the README in the [.docker-setup](https://github.com/dawitalemu4/keycurl/tree/main/.docker-setup) folder for the docker setup guide.
+See the README in the [.docker-setup](https://github.com/4dawit/keycurl/tree/main/.docker-setup) folder for the docker setup guide.
 
 > WARNING: If using keycurl from docker and you want to test localhost urls, replace localhost with host.docker.internal in the url.
 
@@ -74,7 +74,7 @@ To locally run keycurl, you need to have Go, PostgreSQL, Bash, and cURL installe
 
 1. Download the ZIP of this repo or clone the repository
 ```bash
-git clone https://github.com/dawitalemu4/keycurl.git
+git clone https://github.com/4dawit/keycurl.git
 ```
 
 2. Install the dependencies
@@ -111,7 +111,7 @@ View [keycurl.github.io/install](https://keycurl.github.io/install) for more det
 
 ## Startup Shortcuts
 
-Check out my [startup script](https://github.com/dawitalemu4/keycurl/blob/main/startup.sh) to easily start up keycurl locally from a shortcut on your taskbar, or this [startup script](https://github.com/dawitalemu4/keycurl/tree/main/.docker-setup/startup.sh) if you are using docker.
+Check out my [startup script](https://github.com/4dawit/keycurl/blob/main/startup.sh) to easily start up keycurl locally from a shortcut on your taskbar, or this [startup script](https://github.com/4dawit/keycurl/tree/main/.docker-setup/startup.sh) if you are using docker.
 
 Visit [keycurl.github.io/shortcuts](https://keycurl.github.io/shortcuts) for demo videos and tutorials on how to make your own shortcut.
 
@@ -135,9 +135,9 @@ Follow the checklist in the [keycurl.github.io/contributing](https://keycurl.git
 
 **A:**  I don't want to pay for cloud resources for your convenience. Jokes aside, I didn't want to figure out how to make API requests to an API that is locally hosted from keycurl if it was hosted on a deployed server (without having a user download something locally), and I plan on using this on APIs I'm building locally.
 
-Leave a post in the [discussions](https://github.com/dawitalemu4/keycurl/discussions) if you have any questions.
+Leave a post in the [discussions](https://github.com/4dawit/keycurl/discussions) if you have any questions.
 
 
 ## License
 
-This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International Public License - see the [LICENSE.txt](https://github.com/dawitalemu4/keycurl/blob/main/LICENSE.txt).
+This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International Public License - see the [LICENSE.txt](https://github.com/4dawit/keycurl/blob/main/LICENSE.txt).
