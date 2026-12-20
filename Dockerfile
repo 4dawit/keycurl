@@ -2,7 +2,7 @@ ARG GO_VERSION=1.22.2
 
 # for you
 
-# FROM dawitalemu4/keycurl:latest
+# FROM 4dawit/keycurl:latest
 
 # COPY .env .
 
@@ -28,7 +28,7 @@ ARG GO_VERSION=1.22.2
 # COPY --from=builder /keycurl /usr/local/bin
 # COPY --from=builder /go/views /views
 
-# docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t dawitalemu4/keycurl:latest --push .
+# docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t 4dawit/keycurl:latest --push .
 
 
 

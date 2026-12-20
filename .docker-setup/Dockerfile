@@ -1,4 +1,4 @@
-FROM dawitalemu4/keycurl:latest
+FROM 4dawit/keycurl:latest
 
 COPY .env .
 
